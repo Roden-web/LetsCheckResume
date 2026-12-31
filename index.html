@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Let'sCheckResume scans one-page resumes and ranks candidates who meet the job requirements.">
+  <meta name="author" content="Roden Chishano">
+  <meta name="theme-color" content="#0f172a">
   <title>Let'sCheckResume | Home</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,17 +14,43 @@
   <nav>
     <span class="logo">Let'sCheckResume</span>
     <div>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <a href="index.html"><strong>Home</strong></a>
+      <a href="about.html"><strong>About</strong></a>
     </div>
   </nav>
-
   <main>
-    <h1>Find the right candidates faster</h1>
-  <p> This page helps you check one-page resumes against your job requirements
-    <br>
+    <h1>Screen resumes in seconds</h1>
+    <p>Upload a candidate's resume and check in seconds if they match the job requirements</p>
+<div class="demo">
+  <div class="scanner">
+    <img src="resume.png" alt="Sample one-page resume being scanned">
+    <div class="scan-line"></div>
+  </div>
+
+  <div class="results">
+    <small>Demo with sample results</small>
+    <h3>Job: AI / Python Intern</h3>
+    <div class="step"><strong>1. Scanning</strong><span>Reading the resume...</span></div>
+    <div class="step"><strong>2. Scanned results</strong><span>BCA (AI), Python, web development, problem solving</span></div>
+    <div class="step"><strong>3. Required skills</strong><span>✅ BCA ✅ Python ✅ Problem solving</span></div>
+    <div class="step"><strong>4. Extra skills</strong><span>✅ Web development ❌ SQL</span></div>
+    <div class="step"><strong>5. Score</strong><span class="score">80%</span><span>Required: 60 of 60. Extra: 20 of 40.</span></div>
+    <div class="step"><strong>6. Result</strong><span>Meets the requirements. A recruiter makes the final decision.</span></div>
+  </div>
+</div>
     <a class="button" href="about.html">Learn more</a>
   </main>
 
+  <footer>
+  <p class="footer-name">Let'sCheckResume</p>
+  <p>Helping companies check applicant resumes in seconds.</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a>
+  </p>
+  <p class="copyright">&copy; 2026 Roden Chishano. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
