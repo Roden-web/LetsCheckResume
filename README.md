@@ -15,5 +15,14 @@ This project scans one-page resumes, checks the qualifications, and determines w
 - HTML
 - CSS
 
+## Project Structure
+- `html/index.html` — home page and resume-scanning demo
+- `html/about.html` — project information page
+- `css/style.css` — shared page styles
+- `JavaScript/script.js` — demo results animation
+- `resume.png` — sample resume image used by the home page
+
+Open `html/index.html` in a browser to view the site.
+
 ## Author
 Roden Chishano
