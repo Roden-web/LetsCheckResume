@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Let'sCheckResume scans one-page resumes and ranks candidates who meet the job requirements.">
+  <meta name="description" content="Let'sCheckResume scans resumes and ranks candidates who meet the job requirements.">
   <meta name="author" content="Roden Chishano">
   <meta name="theme-color" content="#0f172a">
   <title>Let'sCheckResume | Home</title>
@@ -18,72 +18,76 @@
       <a href="about.html"><strong>About</strong></a>
     </div>
   </nav>
+
   <main>
     <h1>Screen resumes in seconds</h1>
     <p>Upload a candidate's resume and check in seconds if they match the job requirements</p>
-<div class="demo">
-  <div class="scanner">
-    <img src="../resume.png" alt="Sample one-page resume being scanned">
-    <div class="scan-line"></div>
-  </div>
 
-  <div class="results">
-  <div class="results-head">
-    <small>DEMO · SAMPLE RESULTS</small><br>
-    <small>Candidate: Row  Chish</small>
-    <h3>AI / Python Intern</h3>
-  </div>
+    <div class="demo">
+      <div class="scanner">
+        <img src="../resume.png" alt="Sample resume being scanned">
+        <div class="scan-line"></div>
+        <span class="page-label">Page 1 of 2</span>
+      </div>
 
-  <div class="results-body">
-    <div class="step">
-      <strong>Scanning resume</strong>
-      <div class="progress"><i></i></div>
-    </div>
+      <div class="results">
+        <div class="results-head">
+          <small>DEMO · SAMPLE RESULTS</small><br>
+          <small>Candidate: Row Chish</small>
+          <h3>AI / Python Intern</h3>
+        </div>
 
-    <div class="step">
-      <strong>Found in resume</strong>
-      <div class="chips"><span>BCA (AI)</span><span>Python</span><span>Web dev</span><span>Problem solving</span></div>
-    </div>
+        <div class="results-body">
+          <div class="step">
+            <strong>Scanning resume</strong>
+            <div class="progress"><i></i></div>
+          </div>
 
-    <div class="step">
-      <strong>Required skills</strong>
-      <div class="chips"><span class="good">✓ BCA</span><span class="good">✓ Python</span><span class="good">✓ Problem solving</span></div>
-    </div>
+          <div class="step">
+            <strong>Found in resume</strong>
+            <div class="chips"><span>BCA (AI)</span><span>Python</span><span>Web dev</span><span>Problem solving</span></div>
+          </div>
 
-    <div class="step">
-      <strong>Extra skills</strong>
-      <div class="chips"><span class="good">✓ Web dev</span><span class="bad">✕ SQL</span></div>
-    </div>
+          <div class="step">
+            <strong>Required skills</strong>
+            <div class="chips"><span class="good">✓ BCA</span><span class="good">✓ Python</span><span class="good">✓ Problem solving</span></div>
+          </div>
 
-    <div class="step">
-      <strong>Match score</strong>
-      <div class="score-row">
-        <div class="ring"><b>80%</b></div>
-        <div>Required: 60/60<br>Extra: 20/40</div>
+          <div class="step">
+            <strong>Extra skills</strong>
+            <div class="chips"><span class="good">✓ Web dev</span><span class="bad">✕ SQL</span></div>
+          </div>
+
+          <div class="step">
+            <strong>Match score</strong>
+            <div class="score-row">
+              <div class="ring"><b>80%</b></div>
+              <div>Required: 60/60<br>Extra: 20/40</div>
+            </div>
+          </div>
+
+          <div class="step">
+            <strong>Result</strong>
+            <div class="verdict">✓ Meets requirements</div>
+            <em>A recruiter makes the final decision.</em>
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="step">
-      <strong>Result</strong>
-      <div class="verdict">✓ Meets requirements</div>
-      <em>A recruiter makes the final decision.</em>
-    </div>
-  </div>
-</div>
-</div>
     <a class="button" href="about.html">Learn more</a>
   </main>
 
   <footer>
-  <p class="footer-name">Let'sCheckResume</p>
-  <p>Helping companies check applicant resumes in seconds.</p>
-  <p>
-    <a href="index.html">Home</a> |
-    <a href="about.html">About</a>
-  </p>
-  <p class="copyright">Designed and built by <strong>Roden Chishano</strong> &copy; 2026</p>
-</footer>
+    <p class="footer-name">Let'sCheckResume</p>
+    <p>Helping companies check applicant resumes in seconds.</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a>
+    </p>
+    <p class="copyright">Designed and built by <strong>Roden Chishano</strong> &copy; 2026</p>
+  </footer>
 
-<script src="../JavaScript/script.js"></script>
+  <script src="../JavaScript/script.js"></script>
 </body>
 </html>
